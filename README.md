@@ -1,6 +1,6 @@
 # 🕷️ Spider-Man Web Swing Mod
 
-Fortnite-style Spider-Man web swinging mod for **GTA V**.
+Fortnite-style Spider-Man web swinging mod for **GTA 6**.
 
 ## ⬇️ Download
 
@@ -27,7 +27,7 @@ Join the Discord server for support, updates and new mods.
 
 # 🕷️ Spider-Man Web Swing Mod
 
-Mod de balanceo con telarañas estilo Fortnite para **GTA V**.
+Mod de balanceo con telarañas estilo Fortnite para **GTA 6**.
 
 ## ⬇️ Descarga
 
