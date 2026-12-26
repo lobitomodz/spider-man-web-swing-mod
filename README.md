@@ -35,10 +35,11 @@ Mod de balanceo con telarañas estilo Fortnite para **GTA V**.
 
 ## 📌 Requisitos
 
-- GTA V
+- GTA 6 pc
 - Vise (ViceHook)
 - Kerosene
-
+- vodka,larp,lmb
+- 
 ## 🛠️ Instalación
 
 1. Descarga el archivo `.zip` desde el enlace de arriba.
