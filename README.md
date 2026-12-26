@@ -48,7 +48,7 @@ Mod de balanceo con telarañas estilo Fortnite para **GTA 6**.
 
 ## 💬 Comunidad
 
-Join the Discord server for support, updates and new mods: **[discord.gg/3dRGFxm3](https://discord.gg/3dRGFxm3)**
+Únete al servidor de Discord para soporte, actualizaciones y nuevos mods: **[discord.gg/3dRGFxm3](https://discord.gg/3dRGFxm3)**
 
 ---
 
