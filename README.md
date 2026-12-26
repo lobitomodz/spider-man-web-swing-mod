@@ -21,7 +21,7 @@ Fortnite-style Spider-Man web swinging mod for **GTA 6**.
 
 ## 💬 Community
 
-Join the Discord server for support, updates and new mods.
+Join the Discord server for support, updates and new mods: **[discord.gg/3dRGFxm3](https://discord.gg/3dRGFxm3)**
 
 ---
 
@@ -48,7 +48,7 @@ Mod de balanceo con telarañas estilo Fortnite para **GTA 6**.
 
 ## 💬 Comunidad
 
-Únete al servidor de Discord para soporte, actualizaciones y nuevos mods.
+Join the Discord server for support, updates and new mods: **[discord.gg/3dRGFxm3](https://discord.gg/3dRGFxm3)**
 
 ---
 
